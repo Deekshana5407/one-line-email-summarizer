@@ -1,0 +1,10 @@
+.env
+target/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+node_modules/
+*.log
+model_cache/

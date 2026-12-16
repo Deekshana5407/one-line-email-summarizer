@@ -1,0 +1,451 @@
+{
+  "users": [
+    {
+      "id": "user_acd4f2e62c83",
+      "full_name": "edeekshanaed",
+      "email": "edeekshanaed@gmail.com",
+      "password_hash": "1cc50644611f35649b64333049127ef09787abe4b7fa16fa7b650e4c3faa1706",
+      "mail_password": "umky mabi jkyg cnlx",
+      "organization": "",
+      "avatar_color": "hsl(180, 70%, 60%)",
+      "gmail_connected": true,
+      "gmail_email": "edeekshanaed@gmail.com",
+      "gmail_access_token": null,
+      "gmail_refresh_token": null,
+      "preferences": {
+        "summary_word_limit": 20,
+        "preferred_mode": "concise"
+      },
+      "created_at": "2026-10-29T23:10:14.869122",
+      "last_login": "2026-10-31T10:13:14.729622",
+      "_id": "6ae384fef2a0d821439e278a"
+    }
+  ],
+  "emails": [
+    {
+      "id": "email_69509dab",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "Google Security Team",
+        "address": "no-reply@accounts.google.com"
+      },
+      "subject": "Security alert: New sign-in for edeekshanaed@gmail.com",
+      "cleanedBody": "Hi Edeekshanaed,\nWe noticed a new sign-in to your Google Account from a Windows device. If this was you, you don't need to do anything. If this wasn't you, please review your account activity.\nReview activity:",
+      "receivedAt": "2026-10-31T10:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    },
+    {
+      "id": "email_0a0edc08",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "Prof. R. Narayanan",
+        "address": "narayanan.cs@university.edu"
+      },
+      "subject": "Final Project Deliverables Submission Deadline - 10 November",
+      "cleanedBody": "Dear Edeekshanaed and team,\nPlease make sure to submit your final project codebase, IEEE 830 documentation, and recorded video demonstration before 10 November 2026 at 5:00 PM. Late submissions will incur a grade penalty.",
+      "receivedAt": "2026-10-31T08:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    },
+    {
+      "id": "email_94388ae0",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "GitHub Notifications",
+        "address": "notifications@github.com"
+      },
+      "subject": "[one-line-email-summarizer] Pull Request #14 merged into main",
+      "cleanedBody": "Hey Edeekshanaed,\nPull request #14 'Add Gmail Smart Replies & One-Click Calendar integration' has been reviewed and merged into main.\nAll automated CI checks passed. Zero merge conflicts detected.\nView details:",
+      "receivedAt": "2026-10-31T06:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    },
+    {
+      "id": "email_6f0b5856",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "Sarah Jenkins",
+        "address": "sarah.jenkins@techcorp.io"
+      },
+      "subject": "Rescheduled: Sprint Retrospective and Demo Meeting",
+      "cleanedBody": "Hi Edeekshanaed,\nCan we move our bi-weekly Sprint Demo from today 3 PM to tomorrow at 11:30 AM IST? Please confirm your availability by end of day so I can finalize the calendar invite with the engineering team.\nThanks,\nSarah Jenkins\nProduct Lead",
+      "receivedAt": "2026-10-31T04:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    },
+    {
+      "id": "email_e871e67c",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "Kavitha Rajendran",
+        "address": "kavitha.r@startuphub.in"
+      },
+      "subject": "Action Required: Review Pitch Deck before Friday Investor Call",
+      "cleanedBody": "Hello Edeekshanaed,\nPlease review slides 4 through 8 of the pitch deck before our client review on Friday at 4 PM. We need your feedback on the AI architecture diagram and the weekly ROI metrics.\nThank you,\nKavitha Rajendran",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    },
+    {
+      "id": "email_86e47a9c",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "Amazon Web Services",
+        "address": "billing@amazon.com"
+      },
+      "subject": "AWS Cloud Invoice Available for October 2026",
+      "cleanedBody": "Greetings from Amazon Web Services.\nYour monthly billing statement for October 2026 is now available. Your total charges are \u20b90.00 (within Free Tier tier limits).\nManage billing:",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    },
+    {
+      "id": "email_0dc1275a",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "HackerEarth Challenges",
+        "address": "challenges@hackerearth.com"
+      },
+      "subject": "Reminder: National AI Hackathon 2026 Registration Ends in 48 Hours",
+      "cleanedBody": "Hi Edeekshanaed,\nDon't miss out! Registrations for the 2026 National NLP & Generative AI Hackathon close this Thursday at midnight. Build cutting-edge solutions, win \u20b91,50,000 in cash prizes, and network with leading tech founders.\nRegister now:",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    },
+    {
+      "id": "email_bbee6ad9",
+      "userId": "user_acd4f2e62c83",
+      "sender": {
+        "name": "Dr. Ananya Sharma",
+        "address": "ananya.sharma@researchlab.org"
+      },
+      "subject": "Paper Acceptance: 17th International Conference on NLP",
+      "cleanedBody": "Dear Edeekshanaed,\nWe are delighted to inform you that your research paper submission 'Context-Preserving Single Line Neural Summarization using DistilBART' has been accepted for presentation at ICNLP 2026.\nPlease submit the camera-ready version by 20 November.\nCongratulations,\nDr. Ananya Sharma\nProgram Chair",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "read": false,
+      "snoozedUntil": null
+    }
+  ],
+  "summaries": [
+    {
+      "id": "summary_email_69509dab",
+      "emailId": "email_69509dab",
+      "userId": "user_acd4f2e62c83",
+      "subject": "Security alert: New sign-in for edeekshanaed@gmail.com",
+      "senderName": "Google Security Team",
+      "senderAddress": "no-reply@accounts.google.com",
+      "receivedAt": "2026-10-31T10:15:10.046784",
+      "oneLineSummary": "If this wasn't you, please review your account activity.",
+      "wordCount": 9,
+      "modes": {
+        "concise": "If this wasn't you, please review your account activity.",
+        "action_oriented": "Action needed: If this wasn't you, please review your account activity.",
+        "executive": "Key takeaway: Security alert: New sign-in for edeekshanaed@gmail.com \u2013 If this wasn't you, please review your account activity."
+      },
+      "keywords": [
+        "sign",
+        "review",
+        "new sign"
+      ],
+      "category": "Important",
+      "priorityScore": 45,
+      "priorityReasons": [
+        "Standard inbox priority"
+      ],
+      "confidenceScore": 0.88,
+      "confidenceLevel": "HIGH",
+      "needsReview": false,
+      "sentiment": "NEUTRAL",
+      "deadlineText": null,
+      "deadlineDue": null,
+      "actionItems": [
+        "If this wasn't you, please review your account activity"
+      ],
+      "body": "Hi Edeekshanaed,\nWe noticed a new sign-in to your Google Account from a Windows device. If this was you, you don't need to do anything. If this wasn't you, please review your account activity.\nReview activity:",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 202,
+      "feedback": null
+    },
+    {
+      "id": "summary_email_0a0edc08",
+      "emailId": "email_0a0edc08",
+      "userId": "user_acd4f2e62c83",
+      "subject": "Final Project Deliverables Submission Deadline - 10 November",
+      "senderName": "Prof. R. Narayanan",
+      "senderAddress": "narayanan.cs@university.edu",
+      "receivedAt": "2026-10-31T08:15:10.046784",
+      "oneLineSummary": "Please make sure to submit your final project codebase, IEEE 830 documentation.",
+      "wordCount": 12,
+      "modes": {
+        "concise": "Please make sure to submit your final project codebase, IEEE 830 documentation.",
+        "action_oriented": "Action: Please make sure to submit your final project codebase, IEEE 830 documentation.",
+        "executive": "Key takeaway: Final Project Deliverables Submission Deadline - 10 November \u2013 Please make sure to submit your final project codebase."
+      },
+      "keywords": [
+        "project",
+        "november",
+        "final project"
+      ],
+      "category": "General",
+      "priorityScore": 35,
+      "priorityReasons": [
+        "Active deadline detected"
+      ],
+      "confidenceScore": 0.78,
+      "confidenceLevel": "MEDIUM",
+      "needsReview": false,
+      "sentiment": "NEUTRAL",
+      "deadlineText": "before 10",
+      "deadlineDue": "2026-11-01 10:15",
+      "actionItems": [],
+      "body": "Dear Edeekshanaed and team,\nPlease make sure to submit your final project codebase, IEEE 830 documentation, and recorded video demonstration before 10 November 2026 at 5:00 PM. Late submissions will incur a grade penalty.",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 5,
+      "feedback": null
+    },
+    {
+      "id": "summary_email_94388ae0",
+      "emailId": "email_94388ae0",
+      "userId": "user_acd4f2e62c83",
+      "subject": "[one-line-email-summarizer] Pull Request #14 merged into main",
+      "senderName": "GitHub Notifications",
+      "senderAddress": "notifications@github.com",
+      "receivedAt": "2026-10-31T06:15:10.046784",
+      "oneLineSummary": "Pull request #14 'Add Gmail Smart Replies & One-Click Calendar integration' has been reviewed and merged into main.",
+      "wordCount": 18,
+      "modes": {
+        "concise": "Pull request #14 'Add Gmail Smart Replies & One-Click Calendar integration' has been reviewed and merged into main.",
+        "action_oriented": "Action: Pull request #14 'Add Gmail Smart Replies & One-Click Calendar integration' has been reviewed and merged into main.",
+        "executive": "Key takeaway: [one-line-email-summarizer] Pull Request #14 merged into main \u2013 Pull request #14 'Add Gmail Smart Replies & One-Click Calendar."
+      },
+      "keywords": [
+        "request 14",
+        "request",
+        "pull request"
+      ],
+      "category": "General",
+      "priorityScore": 20,
+      "priorityReasons": [
+        "Standard inbox priority"
+      ],
+      "confidenceScore": 0.87,
+      "confidenceLevel": "HIGH",
+      "needsReview": false,
+      "sentiment": "NEUTRAL",
+      "deadlineText": null,
+      "deadlineDue": null,
+      "actionItems": [],
+      "body": "Hey Edeekshanaed,\nPull request #14 'Add Gmail Smart Replies & One-Click Calendar integration' has been reviewed and merged into main.\nAll automated CI checks passed. Zero merge conflicts detected.\nView details:",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 3,
+      "feedback": null
+    },
+    {
+      "id": "summary_email_6f0b5856",
+      "emailId": "email_6f0b5856",
+      "userId": "user_acd4f2e62c83",
+      "subject": "Rescheduled: Sprint Retrospective and Demo Meeting",
+      "senderName": "Sarah Jenkins",
+      "senderAddress": "sarah.jenkins@techcorp.io",
+      "receivedAt": "2026-10-31T04:15:10.046784",
+      "oneLineSummary": "Please confirm your availability by end of day so I can finalize the calendar invite with the engineering team.",
+      "wordCount": 19,
+      "modes": {
+        "concise": "Please confirm your availability by end of day so I can finalize the calendar invite with the engineering team.",
+        "action_oriented": "Action: Please confirm your availability by end of day so I can finalize the calendar invite with the engineering team.",
+        "executive": "Key takeaway: Rescheduled: Sprint Retrospective and Demo Meeting \u2013 Please confirm your availability by end of day."
+      },
+      "keywords": [
+        "sprint",
+        "demo",
+        "finalize calendar"
+      ],
+      "category": "General",
+      "priorityScore": 35,
+      "priorityReasons": [
+        "Sender authority / VIP indicator"
+      ],
+      "confidenceScore": 0.77,
+      "confidenceLevel": "MEDIUM",
+      "needsReview": false,
+      "sentiment": "POSITIVE",
+      "deadlineText": null,
+      "deadlineDue": null,
+      "actionItems": [],
+      "body": "Hi Edeekshanaed,\nCan we move our bi-weekly Sprint Demo from today 3 PM to tomorrow at 11:30 AM IST? Please confirm your availability by end of day so I can finalize the calendar invite with the engineering team.\nThanks,\nSarah Jenkins\nProduct Lead",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 3,
+      "feedback": null
+    },
+    {
+      "id": "summary_email_e871e67c",
+      "emailId": "email_e871e67c",
+      "userId": "user_acd4f2e62c83",
+      "subject": "Action Required: Review Pitch Deck before Friday Investor Call",
+      "senderName": "Kavitha Rajendran",
+      "senderAddress": "kavitha.r@startuphub.in",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "oneLineSummary": "Please review slides 4 through 8 of the pitch deck before our client review on Friday at 4 PM.",
+      "wordCount": 19,
+      "modes": {
+        "concise": "Please review slides 4 through 8 of the pitch deck before our client review on Friday at 4 PM.",
+        "action_oriented": "Action needed: Please review slides 4 through 8 of the pitch deck before our client review on Friday at 4 PM.",
+        "executive": "Key takeaway: Action Required: Review Pitch Deck before Friday Investor Call \u2013 before our client review on Friday at 4 PM."
+      },
+      "keywords": [
+        "review",
+        "pitch deck",
+        "pitch"
+      ],
+      "category": "Urgent",
+      "priorityScore": 75,
+      "priorityReasons": [
+        "Contains urgency cue: 'action required'"
+      ],
+      "confidenceScore": 0.82,
+      "confidenceLevel": "MEDIUM",
+      "needsReview": false,
+      "sentiment": "POSITIVE",
+      "deadlineText": null,
+      "deadlineDue": null,
+      "actionItems": [],
+      "body": "Hello Edeekshanaed,\nPlease review slides 4 through 8 of the pitch deck before our client review on Friday at 4 PM. We need your feedback on the AI architecture diagram and the weekly ROI metrics.\nThank you,\nKavitha Rajendran",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 4,
+      "feedback": null
+    },
+    {
+      "id": "summary_email_86e47a9c",
+      "emailId": "email_86e47a9c",
+      "userId": "user_acd4f2e62c83",
+      "subject": "AWS Cloud Invoice Available for October 2026",
+      "senderName": "Amazon Web Services",
+      "senderAddress": "billing@amazon.com",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "oneLineSummary": "Your monthly billing statement for October 2026 is now available.",
+      "wordCount": 10,
+      "modes": {
+        "concise": "Your monthly billing statement for October 2026 is now available.",
+        "action_oriented": "Action: Your monthly billing statement for October 2026 is now available.",
+        "executive": "Key takeaway: AWS Cloud Invoice Available for October 2026 \u2013 Your monthly billing statement for October 2026 is now available."
+      },
+      "keywords": [
+        "tier",
+        "october 2026",
+        "october"
+      ],
+      "category": "Important",
+      "priorityScore": 45,
+      "priorityReasons": [
+        "Standard inbox priority"
+      ],
+      "confidenceScore": 0.78,
+      "confidenceLevel": "MEDIUM",
+      "needsReview": false,
+      "sentiment": "NEUTRAL",
+      "deadlineText": null,
+      "deadlineDue": null,
+      "actionItems": [],
+      "body": "Greetings from Amazon Web Services.\nYour monthly billing statement for October 2026 is now available. Your total charges are \u20b90.00 (within Free Tier tier limits).\nManage billing:",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 4,
+      "feedback": null
+    },
+    {
+      "id": "summary_email_0dc1275a",
+      "emailId": "email_0dc1275a",
+      "userId": "user_acd4f2e62c83",
+      "subject": "Reminder: National AI Hackathon 2026 Registration Ends in 48 Hours",
+      "senderName": "HackerEarth Challenges",
+      "senderAddress": "challenges@hackerearth.com",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "oneLineSummary": "Reminder announced.",
+      "wordCount": 2,
+      "modes": {
+        "concise": "Reminder announced.",
+        "action_oriented": "Action: Register for Reminder before the deadline.",
+        "executive": "Key takeaway: Reminder \u2013 Student Opportunity."
+      },
+      "keywords": [
+        "national",
+        "hackathon",
+        "2026"
+      ],
+      "category": "General",
+      "priorityScore": 35,
+      "priorityReasons": [
+        "Sender authority / VIP indicator"
+      ],
+      "confidenceScore": 0.45,
+      "confidenceLevel": "LOW",
+      "needsReview": true,
+      "sentiment": "NEUTRAL",
+      "deadlineText": null,
+      "deadlineDue": null,
+      "actionItems": [],
+      "body": "Hi Edeekshanaed,\nDon't miss out! Registrations for the 2026 National NLP & Generative AI Hackathon close this Thursday at midnight. Build cutting-edge solutions, win \u20b91,50,000 in cash prizes, and network with leading tech founders.\nRegister now:",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 6,
+      "feedback": null
+    },
+    {
+      "id": "summary_email_bbee6ad9",
+      "emailId": "email_bbee6ad9",
+      "userId": "user_acd4f2e62c83",
+      "subject": "Paper Acceptance: 17th International Conference on NLP",
+      "senderName": "Dr. Ananya Sharma",
+      "senderAddress": "ananya.sharma@researchlab.org",
+      "receivedAt": "2026-10-31T00:15:10.046784",
+      "oneLineSummary": "Paper Acceptance (ICNLP 2026) announced.",
+      "wordCount": 5,
+      "modes": {
+        "concise": "Paper Acceptance (ICNLP 2026) announced.",
+        "action_oriented": "Action: Register for Paper Acceptance before the deadline.",
+        "executive": "Key takeaway: Paper Acceptance \u2013 Student Opportunity."
+      },
+      "keywords": [
+        "paper",
+        "delighted inform",
+        "delighted"
+      ],
+      "category": "General",
+      "priorityScore": 20,
+      "priorityReasons": [
+        "Standard inbox priority"
+      ],
+      "confidenceScore": 0.55,
+      "confidenceLevel": "MEDIUM",
+      "needsReview": false,
+      "sentiment": "POSITIVE",
+      "deadlineText": null,
+      "deadlineDue": null,
+      "actionItems": [
+        "Please submit the camera-ready version by 20 november"
+      ],
+      "body": "Dear Edeekshanaed,\nWe are delighted to inform you that your research paper submission 'Context-Preserving Single Line Neural Summarization using DistilBART' has been accepted for presentation at ICNLP 2026.\nPlease submit the camera-ready version by 20 November.\nCongratulations,\nDr. Ananya Sharma\nProgram Chair",
+      "userMarkedImportant": false,
+      "modelName": "OLES-DistilBART-Concise",
+      "modelVersion": "v1.2",
+      "processingMs": 4,
+      "feedback": null
+    }
+  ],
+  "feedback": [],
+  "engagement_logs": [],
+  "system_config": []
+}

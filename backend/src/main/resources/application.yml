@@ -1,0 +1,32 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: one-line-email-summarizer
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/oles}
+      auto-index-creation: true
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    access-expiry-minutes: ${JWT_ACCESS_EXPIRY_MIN:60}
+    refresh-expiry-days: ${JWT_REFRESH_EXPIRY_DAYS:7}
+  crypto:
+    token-key: ${TOKEN_ENCRYPTION_KEY}
+  ai-service-url: ${AI_SERVICE_URL:http://localhost:8000}
+  frontend-url: ${FRONTEND_URL:http://localhost:3000}
+  oauth:
+    google:
+      client-id: ${GOOGLE_CLIENT_ID:}
+      client-secret: ${GOOGLE_CLIENT_SECRET:}
+      scopes: openid,email,profile,https://www.googleapis.com/auth/gmail.readonly
+    microsoft:
+      client-id: ${MICROSOFT_CLIENT_ID:}
+      client-secret: ${MICROSOFT_CLIENT_SECRET:}
+      scopes: openid,email,profile,offline_access,Mail.Read
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

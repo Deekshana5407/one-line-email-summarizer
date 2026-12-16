@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One-Line Email Summarizer | AI Digest System</title>
+  <meta name="description" content="AI-Powered Email Digest and Single-Line Summarization System built with NLP summarization and priority categorization.">
+
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Chart.js for Visualizations (REQ-22) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+
+  <!-- React 18 & Babel for Component Architecture -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Theme Pre-loader -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('oles_theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+        if (t === 'light') {
+          document.documentElement.classList.add('light-theme');
+        } else {
+          document.documentElement.classList.add('dark-theme');
+        }
+      } catch(e) {}
+    })();
+  </script>
+
+  <!-- Custom Glassmorphic Styling -->
+  <link rel="stylesheet" href="/static/css/style.css?v=20261029_3">
+</head>
+<body>
+  <div id="root">
+    <!-- Fallback while React loads -->
+    <div style="display:flex; height:100vh; align-items:center; justify-content:center; flex-direction:column; gap:16px;">
+      <i class="fa-solid fa-circle-notch fa-spin fa-2x" style="color:#6366f1;"></i>
+      <p style="color:#94a3b8; font-family:'Inter', sans-serif;">Initializing One-Line Email Summarizer & MongoDB Atlas...</p>
+    </div>
+  </div>
+
+  <!-- React Application Source -->
+  <script type="text/babel" src="/static/js/app.js?v=20261029_4"></script>
+</body>
+</html>

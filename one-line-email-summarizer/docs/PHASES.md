@@ -1,0 +1,1 @@
+1 Architecture · 2 Mongo schema · 3 Backend · 4 OAuth · 5 Gmail · 6 Preprocessing · 7 AI service · 8 Summarize/Classify · 9 Priority/Deadline/Action · 10 Frontend · 11 Search/Analytics · 12 Feedback · 13 Admin · 14 Security · 15 Testing · 16 Deployment

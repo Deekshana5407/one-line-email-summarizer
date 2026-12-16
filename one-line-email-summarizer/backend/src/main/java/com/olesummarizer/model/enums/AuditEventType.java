@@ -1,0 +1,5 @@
+package com.olesummarizer.model.enums;
+
+public enum AuditEventType {
+    LOGIN, LOGOUT, LOGIN_FAILED, OAUTH_CONNECTED, OAUTH_REVOKED, ADMIN_ACTION, PROCESSING_FAILURE, DATA_DELETED, CONFIG_CHANGED
+}
